@@ -95,4 +95,3 @@ let ae = [1,2,3,4,5];
 console.log(ae);
 console.log(ae.slice(-3,3));
 console.log(ae.splice(-4,1));
-console.log(ae);
