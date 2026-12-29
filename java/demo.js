@@ -143,4 +143,3 @@ else if(arr[i]<secondsmall){
 }
 console.log(firstsmall);
 console.log(secondsmall);
-console.log("activated");
